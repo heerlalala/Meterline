@@ -64,3 +64,5 @@ RAW MATERIAL for the day you did the AI-assisted build session (true facts; put 
 **Tomorrow:** TODO
 
 **2026-12-19 (pre-submission price re-check):** caught dead Groq models (Kimi K2, Llama 3.3 70B, Llama 3.1 8B — all shut down for self-serve users in 2026) and a missing Gemini model (3.5 Flash no longer on Google's pricing page); replaced with current official prices (GPT-OSS 120B/20B on Groq, Gemini 3.8 Flash at its durable Jan 2027 rate) and regenerated PRICING_SOURCES.md.
+
+**2026-12-19 (customer conversations):** completed 3 customer-discovery conversations (Faheem, founder; Jush, freelancer; Gaurav, product manager — notes in USER_INTERVIEWS.md / CUSTOMER_CONVERSATIONS.md, quotes paraphrased from recollection). Key learning: all three mostly pay for consumer AI subscriptions, not metered API usage, and conflated the two — so README/intake wording now distinguishes subscription vs API spend, and usage visibility ("see where the money goes") is foregrounded alongside savings. Only Gaurav disclosed spend (~₹5,000/month); validating with people who pay metered API bills is the next step.
