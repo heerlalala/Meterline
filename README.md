@@ -2,7 +2,7 @@
 
 Meterline is a free tool that turns a description of your LLM workload into an itemised cost report: what you spend now, which cheaper models would meet your quality bar, which pricing levers (caching, batch, routing) you are missing, and your total monthly and annual savings. It is for engineers and founders who picked one model at launch and never revisited the bill, and it doubles as a lead-generation asset for Meterline (a fictional company created for this assignment).
 
-- **Live app:** TODO: add your deployed URL here (see "Deploy" below)
+- **Live app:** https://meterline-seven.vercel.app
 - **Demo video:** TODO: add link
 - **Screenshots (add at least 3):** TODO: `docs/screenshots/home.png`, `docs/screenshots/report.png`, `docs/screenshots/share-card.png`
 
@@ -47,4 +47,4 @@ With no environment variables the app still works end to end: the AI intake fall
 6. **Plain CSS, system fonts and HTML bars instead of a UI kit and chart library.** Smaller bundle for the Lighthouse target and a chart that screen readers can read, at the cost of more hand-written CSS.
 
 ## Known limits
-See `ARCHITECTURE.md` (scaling), `PRICING_SOURCES.md` (prices that could not be re-verified: Gemini and Groq) and `MODEL_TIERS.md` (tier placements that still need benchmark links).
+See `ARCHITECTURE.md` (scaling), `PRICING_SOURCES.md` (every price traced to an official page, checked 2026-12-19) and `MODEL_TIERS.md` (tier placements; Groq rows carry benchmark scores, other rows still need benchmark links).

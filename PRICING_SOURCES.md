@@ -19,10 +19,11 @@ Generated from `src/data/models.ts` by `npm run docs`. All prices are USD per 1M
 - GPT-6 Luna (`gpt-6-luna`): input $0.1 / output $0.5 per 1M tokens; cached input read $0.01, no write fee; batch 50% off (stacks with caching) — https://developers.openai.com/api/docs/pricing — checked 2026-12-19
 
 ## Google (Gemini)
-- Gemini 3.1 Pro (preview) (`gemini-3-1-pro`): input $2 / output $12 per 1M tokens; cached input read $0.2, no write fee, storage $4.5/1M tokens/hour; batch 50% off (cache read price not discounted further) — https://ai.google.dev/gemini-api/docs/pricing — checked 2026-12-19 — **NOT RE-VERIFIED**
-  - Note: Fetched copy says 'Last updated 2026-06-02'. Search snippets mention newer Gemini models (3.6/3.7/3.8 Flash, Gemini 4) whose prices could not be retrieved. Re-check before submitting. Prompts up to 200k tokens.
-- Gemini 3.5 Flash (`gemini-3-5-flash`): input $1.5 / output $9 per 1M tokens; cached input read $0.15, no write fee, storage $1/1M tokens/hour; batch 50% off (cache read price not discounted further) — https://ai.google.dev/gemini-api/docs/pricing — checked 2026-12-19 — **NOT RE-VERIFIED**
-  - Note: Same staleness caveat as Gemini 3.1 Pro.
+- Gemini 3.1 Pro (preview) (`gemini-3-1-pro`): input $2 / output $12 per 1M tokens; cached input read $0.2, no write fee, storage $4.5/1M tokens/hour; batch 50% off (cache read price not discounted further) — https://ai.google.dev/gemini-api/docs/pricing — checked 2026-12-19
+  - Note: Prompts up to 200k tokens; above that $4/$18, cache $0.40.
+- Gemini 3.8 Flash (`gemini-3-8-flash`): input $1.5 / output $7.5 per 1M tokens; cached input read $0.15, no write fee, storage $1/1M tokens/hour; batch 50% off (cache read price not discounted further) — https://ai.google.dev/gemini-api/docs/pricing — checked 2026-12-19
+  - Note: Rate from 1 Jan 2027. A promo through 31 Dec 2026 halves it ($0.75/$3.75, cache $0.075, storage $0.50); annual savings use the durable rate. Replaces Gemini 3.5 Flash, no longer on Google's pricing page.
+- Gemini 3.1 Flash-Lite (`gemini-3-1-flash-lite`): input $0.25 / output $1.5 per 1M tokens; cached input read $0.025, no write fee, storage $1/1M tokens/hour; batch 50% off (cache read price not discounted further) — https://ai.google.dev/gemini-api/docs/pricing — checked 2026-12-19
 - Gemini 3.1 Flash-Lite (`gemini-3-1-flash-lite`): input $0.25 / output $1.5 per 1M tokens; cached input read $0.025, no write fee, storage $1/1M tokens/hour; batch 50% off (cache read price not discounted further) — https://ai.google.dev/gemini-api/docs/pricing — checked 2026-12-19 — **NOT RE-VERIFIED**
   - Note: Same staleness caveat as Gemini 3.1 Pro.
 
@@ -41,12 +42,10 @@ Generated from `src/data/models.ts` by `npm run docs`. All prices are USD per 1M
   - Note: Peak rate; off-peak is half. Tier is deliberately conservative.
 
 ## Groq (hosted open-weight models)
-- Kimi K2 (Groq) (`groq-kimi-k2`): input $1 / output $3 per 1M tokens; cached input read $0.5, no write fee; batch 50% off (cache read price not discounted further) — https://groq.com/pricing — checked 2026-12-19 — **NOT RE-VERIFIED**
-  - Note: From a search snippet of groq.com/pricing; the live page could not be fetched.
-- Llama 3.3 70B (Groq) (`groq-llama-3-3-70b`): input $0.59 / output $0.79 per 1M tokens; no prompt caching modelled; batch 50% off (cache read price not discounted further) — https://groq.com/pricing — checked 2026-12-19 — **NOT RE-VERIFIED**
-  - Note: From third-party tables dated April 2026; confirm on groq.com/pricing.
-- Llama 3.1 8B Instant (Groq) (`groq-llama-3-1-8b`): input $0.05 / output $0.08 per 1M tokens; no prompt caching modelled; batch 50% off (cache read price not discounted further) — https://groq.com/pricing — checked 2026-12-19 — **NOT RE-VERIFIED**
-  - Note: From third-party tables dated April 2026; confirm on groq.com/pricing.
+- GPT-OSS 120B (Groq) (`groq-gpt-oss-120b`): input $0.33 / output $0.71 per 1M tokens; cached input read $0.17, no write fee; batch 50% off (cache read price not discounted further) — https://console.groq.com/docs/models — checked 2026-12-19
+  - Note: Groq's recommended replacement for Kimi K2 and Llama 3.3 70B, both shut down in 2026. Batch 50% off, does not stack with cache discount.
+- GPT-OSS 20B (Groq) (`groq-gpt-oss-20b`): input $0.17 / output $0.36 per 1M tokens; cached input read $0.09, no write fee; batch 50% off (cache read price not discounted further) — https://console.groq.com/docs/models — checked 2026-12-19
+  - Note: Groq's recommended replacement for Llama 3.1 8B Instant, shut down Aug 2026. Batch 50% off, does not stack with cache discount.
 
 ## Cross-cutting assumptions (not provider prices)
 - Meterline committed-use discount: a flat 20% off list price, applied last. This is an assumption stated in the assignment brief, not a published price.

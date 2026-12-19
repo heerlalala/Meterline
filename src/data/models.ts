@@ -17,7 +17,7 @@ const OPENAI_URL = "https://developers.openai.com/api/docs/pricing";
 const GOOGLE_URL = "https://ai.google.dev/gemini-api/docs/pricing";
 const MISTRAL_URL = "https://docs.mistral.ai/inference/pricing";
 const DEEPSEEK_URL = "https://api-docs.deepseek.com/quick_start/pricing";
-const GROQ_URL = "https://groq.com/pricing";
+const GROQ_URL = "https://console.groq.com/docs/models";
 
 export const MODELS: Model[] = [
   // ---- Anthropic (official page, fetched 2026-12-19) ----
@@ -48,14 +48,18 @@ export const MODELS: Model[] = [
     input: 0.1, output: 0.5, cacheRead: 0.01, cacheWriteMult: 1, batchMult: 0.5, batchCacheStacks: true,
     sourceUrl: OPENAI_URL, checkedAt: "2026-12-19", verified: true },
 
-  // ---- Google (STALE: only a copy last updated 2026-06-02 could be fetched; newer Gemini models exist) ----
+  // ---- Google (official page, fetched 2026-12-19) ----
   { id: "gemini-3-1-pro", provider: "google", name: "Gemini 3.1 Pro (preview)", sizeClass: "flagship", preset: "frontier",
     input: 2, output: 12, cacheRead: 0.2, cacheWriteMult: 1, cacheStoragePerMTokHour: 4.5, batchMult: 0.5, batchCacheStacks: false,
-    sourceUrl: GOOGLE_URL, checkedAt: "2026-12-19", verified: false,
-    note: "Fetched copy says 'Last updated 2026-06-02'. Search snippets mention newer Gemini models (3.6/3.7/3.8 Flash, Gemini 4) whose prices could not be retrieved. Re-check before submitting. Prompts up to 200k tokens." },
-  { id: "gemini-3-5-flash", provider: "google", name: "Gemini 3.5 Flash", sizeClass: "mid", preset: "strong",
-    input: 1.5, output: 9, cacheRead: 0.15, cacheWriteMult: 1, cacheStoragePerMTokHour: 1, batchMult: 0.5, batchCacheStacks: false,
-    sourceUrl: GOOGLE_URL, checkedAt: "2026-12-19", verified: false, note: "Same staleness caveat as Gemini 3.1 Pro." },
+    sourceUrl: GOOGLE_URL, checkedAt: "2026-12-19", verified: true,
+    note: "Prompts up to 200k tokens; above that $4/$18, cache $0.40." },
+  { id: "gemini-3-8-flash", provider: "google", name: "Gemini 3.8 Flash", sizeClass: "mid", preset: "strong",
+    input: 1.5, output: 7.5, cacheRead: 0.15, cacheWriteMult: 1, cacheStoragePerMTokHour: 1, batchMult: 0.5, batchCacheStacks: false,
+    sourceUrl: GOOGLE_URL, checkedAt: "2026-12-19", verified: true,
+    note: "Rate from 1 Jan 2027. A promo through 31 Dec 2026 halves it ($0.75/$3.75, cache $0.075, storage $0.50); annual savings use the durable rate. Replaces Gemini 3.5 Flash, no longer on Google's pricing page." },
+  { id: "gemini-3-1-flash-lite", provider: "google", name: "Gemini 3.1 Flash-Lite", sizeClass: "small", preset: "efficient",
+    input: 0.25, output: 1.5, cacheRead: 0.025, cacheWriteMult: 1, cacheStoragePerMTokHour: 1, batchMult: 0.5, batchCacheStacks: false,
+    sourceUrl: GOOGLE_URL, checkedAt: "2026-12-19", verified: true },
   { id: "gemini-3-1-flash-lite", provider: "google", name: "Gemini 3.1 Flash-Lite", sizeClass: "small", preset: "efficient",
     input: 0.25, output: 1.5, cacheRead: 0.025, cacheWriteMult: 1, cacheStoragePerMTokHour: 1, batchMult: 0.5, batchCacheStacks: false,
     sourceUrl: GOOGLE_URL, checkedAt: "2026-12-19", verified: false, note: "Same staleness caveat as Gemini 3.1 Pro." },
@@ -85,19 +89,15 @@ export const MODELS: Model[] = [
     sourceUrl: DEEPSEEK_URL, checkedAt: "2026-12-19", verified: true,
     note: "Peak rate; off-peak is half. Tier is deliberately conservative." },
 
-  // ---- Open-weight models on Groq (UNVERIFIED: groq.com/pricing redirected to the home page when fetched) ----
-  { id: "groq-kimi-k2", provider: "groq", name: "Kimi K2 (Groq)", sizeClass: "flagship", preset: "open-large",
-    input: 1, output: 3, cacheRead: 0.5, cacheWriteMult: 1, batchMult: 0.5, batchCacheStacks: false,
-    sourceUrl: GROQ_URL, checkedAt: "2026-12-19", verified: false,
-    note: "From a search snippet of groq.com/pricing; the live page could not be fetched." },
-  { id: "groq-llama-3-3-70b", provider: "groq", name: "Llama 3.3 70B (Groq)", sizeClass: "mid", preset: "open-large",
-    input: 0.59, output: 0.79, cacheRead: null, cacheWriteMult: 1, batchMult: 0.5, batchCacheStacks: false,
-    sourceUrl: GROQ_URL, checkedAt: "2026-12-19", verified: false,
-    note: "From third-party tables dated April 2026; confirm on groq.com/pricing." },
-  { id: "groq-llama-3-1-8b", provider: "groq", name: "Llama 3.1 8B Instant (Groq)", sizeClass: "small", preset: "efficient",
-    input: 0.05, output: 0.08, cacheRead: null, cacheWriteMult: 1, batchMult: 0.5, batchCacheStacks: false,
-    sourceUrl: GROQ_URL, checkedAt: "2026-12-19", verified: false,
-    note: "From third-party tables dated April 2026; confirm on groq.com/pricing." },
+  // ---- Open-weight models on Groq (official models page, fetched 2026-12-19) ----
+  { id: "groq-gpt-oss-120b", provider: "groq", name: "GPT-OSS 120B (Groq)", sizeClass: "flagship", preset: "open-large",
+    input: 0.33, output: 0.71, cacheRead: 0.17, cacheWriteMult: 1, batchMult: 0.5, batchCacheStacks: false,
+    sourceUrl: GROQ_URL, checkedAt: "2026-12-19", verified: true,
+    note: "Groq's recommended replacement for Kimi K2 and Llama 3.3 70B, both shut down in 2026. Batch 50% off, does not stack with cache discount." },
+  { id: "groq-gpt-oss-20b", provider: "groq", name: "GPT-OSS 20B (Groq)", sizeClass: "small", preset: "efficient",
+    input: 0.17, output: 0.36, cacheRead: 0.09, cacheWriteMult: 1, batchMult: 0.5, batchCacheStacks: false,
+    sourceUrl: GROQ_URL, checkedAt: "2026-12-19", verified: true,
+    note: "Groq's recommended replacement for Llama 3.1 8B Instant, shut down Aug 2026. Batch 50% off, does not stack with cache discount." },
 ];
 
 const BY_ID = new Map(MODELS.map((m) => [m.id, m]));

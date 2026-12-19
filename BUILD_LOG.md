@@ -62,3 +62,5 @@ RAW MATERIAL for the day you did the AI-assisted build session (true facts; put 
 **Learned:** TODO
 **Stuck on:** TODO
 **Tomorrow:** TODO
+
+**2026-12-19 (pre-submission price re-check):** caught dead Groq models (Kimi K2, Llama 3.3 70B, Llama 3.1 8B — all shut down for self-serve users in 2026) and a missing Gemini model (3.5 Flash no longer on Google's pricing page); replaced with current official prices (GPT-OSS 120B/20B on Groq, Gemini 3.8 Flash at its durable Jan 2027 rate) and regenerated PRICING_SOURCES.md.
