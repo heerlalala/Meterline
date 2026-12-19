@@ -12,7 +12,7 @@ Meterline resells committed-use API capacity at 20% off list (the assumption in 
 ## Funnel assumptions
 Visitor → report is not the constraint; report → customer is. Three steps: **h** = share of reports with over $1,000/month savings, **c** = share of those who book a call, **k** = share of calls that sign.
 
-- Broad traffic (Hacker News, communities, search): h = 8%, c = 30%, k = 15%, so report → customer = 0.08 x 0.30 x 0.15 = **0.36%**. Using the more cautious 0.12% observed-style guess from GTM.md week-1 numbers (about 2 calls per 315 reports at k = 15%) gives **0.1%**. I use **0.12%** for broad channels below.
+- Broad traffic (Hacker News, communities, search): optimistic h = 8%, c = 30%, k = 15% gives 0.36%. A cautious case (h = 5%, c = 20%, k = 12%) gives **0.12%**, which also matches GTM.md's week-1 target of about 2 to 3 calls per 315 reports at k = 15%. I use **0.12%** for broad channels below.
 - Hand-picked DM targets (already spending $2k+): h = 40%, c = 30%, k = 15%, so **1.8%**.
 
 ## CAC per channel (30 days; founder time valued at $50/hour; no cash spend)
