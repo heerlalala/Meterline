@@ -1,6 +1,6 @@
-# Tokentab
+# Meterline
 
-Tokentab is a free tool that turns a description of your LLM workload into an itemised cost report: what you spend now, which cheaper models would meet your quality bar, which pricing levers (caching, batch, routing) you are missing, and your total monthly and annual savings. It is for engineers and founders who picked one model at launch and never revisited the bill, and it doubles as a lead-generation asset for Meterline (a fictional company created for this assignment).
+Meterline is a free tool that turns a description of your LLM workload into an itemised cost report: what you spend now, which cheaper models would meet your quality bar, which pricing levers (caching, batch, routing) you are missing, and your total monthly and annual savings. It is for engineers and founders who picked one model at launch and never revisited the bill, and it doubles as a lead-generation asset for Meterline (a fictional company created for this assignment).
 
 - **Live app:** TODO: add your deployed URL here (see "Deploy" below)
 - **Demo video:** TODO: add link

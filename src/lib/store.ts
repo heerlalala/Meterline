@@ -13,8 +13,8 @@ interface Mem {
   leads: (Lead & { id: string; createdAt: string })[];
   counters: Map<string, number>;
 }
-const g = globalThis as unknown as { __tokentabMem?: Mem };
-const mem: Mem = (g.__tokentabMem ??= { reports: new Map(), leads: [], counters: new Map() });
+const g = globalThis as unknown as { __MeterlineMem?: Mem };
+const mem: Mem = (g.__MeterlineMem ??= { reports: new Map(), leads: [], counters: new Map() });
 
 async function sb(path: string, init: RequestInit = {}): Promise<Response> {
   return fetch(`${url()}/rest/v1/${path}`, {

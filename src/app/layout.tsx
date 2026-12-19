@@ -5,9 +5,9 @@ const site = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site),
-  title: "Tokentab: what should your LLM bill be?",
+  title: "Meterline: what should your LLM bill be?",
   description: "Describe your LLM workload and get an itemised cost breakdown with cheaper models, caching and batch savings. Free, no login.",
-  openGraph: { title: "Tokentab: what should your LLM bill be?", description: "Itemise your LLM spend and see what you could save.", type: "website" },
+  openGraph: { title: "Meterline: what should your LLM bill be?", description: "Itemise your LLM spend and see what you could save.", type: "website" },
   twitter: { card: "summary_large_image" },
 };
 export const viewport: Viewport = { width: "device-width", initialScale: 1 };

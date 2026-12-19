@@ -7,7 +7,7 @@ import { PROVIDERS, QUALITIES, QUALITY_LABEL, TASKS, TASK_LABEL } from "@/lib/ty
 import type { Quality, TaskType } from "@/lib/types";
 import { ReportRequestSchema } from "@/lib/schema";
 
-const STORAGE_KEY = "tokentab.workload.v1";
+const STORAGE_KEY = "Meterline.workload.v1";
 const MAX_CHARS = 1500;
 
 interface FormLine {

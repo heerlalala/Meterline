@@ -13,9 +13,9 @@ export async function sendReportEmail(to: string, report: StoredReport): Promise
       method: "POST",
       headers: { authorization: `Bearer ${key}`, "content-type": "application/json" },
       body: JSON.stringify({
-        from: process.env.EMAIL_FROM ?? "Tokentab <onboarding@resend.dev>",
+        from: process.env.EMAIL_FROM ?? "Meterline <onboarding@resend.dev>",
         to,
-        subject: `Your Tokentab report: ${fmtUsd(report.result.savingsAnnual)} a year in possible savings`,
+        subject: `Your Meterline report: ${fmtUsd(report.result.savingsAnnual)} a year in possible savings`,
         text: `Your LLM cost report is saved here:\n${link}\n\nCurrent spend: ${fmtUsd(report.result.currentMonthly)}/month. Optimised: ${fmtUsd(report.result.optimisedMonthly)}/month.\n\nThe link is public to anyone who has it, but it never shows your email or company.`,
       }),
     });
