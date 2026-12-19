@@ -3,8 +3,16 @@
 Meterline is a free tool that turns a description of your LLM workload into an itemised cost report: what you spend now, which cheaper models would meet your quality bar, which pricing levers (caching, batch, routing) you are missing, and your total monthly and annual savings. It is for engineers and founders who picked one model at launch and never revisited the bill, and it doubles as a lead-generation asset for Meterline (a fictional company created for this assignment). It optimises metered LLM API spend; consumer AI subscriptions (ChatGPT Plus, Claude Max, Cursor etc.) are a different cost and are not covered by the report — a distinction all three customer conversations showed users conflating (see USER_INTERVIEWS.md).
 
 - **Live app:** https://meterline-seven.vercel.app
-- **Demo video:** TODO: add link
-- **Screenshots (add at least 3):** TODO: `docs/screenshots/home.png`, `docs/screenshots/report.png`, `docs/screenshots/share-card.png`
+- **Demo video:** No demo video recorded yet — the live app and screenshots below show the full flow (describe workload → itemised report → shareable link).
+- **Lighthouse (mobile, live URL, 19 Dec 2026):** Performance 90, Accessibility 100, Best Practices 96, SEO 100.
+
+## Screenshots
+
+![Meterline home and plain-English intake](docs/screenshots/home.png)
+
+![Meterline itemised cost report](docs/screenshots/report.png)
+
+![Meterline share card with annual savings](docs/screenshots/share-card.png)
 
 ## Quick start
 

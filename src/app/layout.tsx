@@ -18,7 +18,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <div className="wrap">
           <header className="top">
-            <a className="brand" href="/">Token<span>tab</span></a>
+            <a className="brand" href="/">Meter<span>line</span></a>
             <span className="small">Free tool by Meterline</span>
           </header>
           <main id="main">{children}</main>
